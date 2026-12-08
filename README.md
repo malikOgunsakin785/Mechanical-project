@@ -15,6 +15,9 @@ CAD Software: FreeCAD
                                            Table of Contents
 ##  MACHINE DESIGN  ##
 1. Palm-Kernel Cracking & Separation Machine(https://github.com/malikOgunsakin785/Palm-Kernel-Cracking-and-Separation-Machine-CAD-Design)
+2. Palmfruit Seperator or Selector (https://github.com/malikOgunsakin785/Palmfruit-Seperator-or-Selector)
+
+
 
 
 ##  MECHANICAL COMPONENTS  ##
