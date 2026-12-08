@@ -14,5 +14,9 @@ CAD Software: FreeCAD
 
                                            Table of Contents
 ##  MACHINE DESIGN  ##
-1. Sonar-Rock Prediction (https://github.com/malikOgunsakin785/Sonar-Rock-Prediction)
-2. Palm-Kernel Cracking & Separation Machine(https://github.com/malikOgunsakin785/Palm-Kernel-Cracking-and-Separation-Machine-CAD-Design)
+1. Palm-Kernel Cracking & Separation Machine(https://github.com/malikOgunsakin785/Palm-Kernel-Cracking-and-Separation-Machine-CAD-Design)
+
+
+##  MECHANICAL COMPONENTS  ##
+1. 35mm Ball bearing (https://github.com/malikOgunsakin785/35mm-Ball-bearing)
+
