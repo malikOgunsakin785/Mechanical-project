@@ -14,3 +14,4 @@ CAD Software: FreeCAD
 
                                            Table of Contents
 ##  MACHINE DESIGN  ##
+1. Sonar-Rock Prediction (https://github.com/malikOgunsakin785/Sonar-Rock-Prediction)
